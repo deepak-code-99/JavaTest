@@ -6,4 +6,12 @@ ii) after that put this  =  sign and click enter
 
 features 
 * can calculate 10 to 20 digits
-* error handling built in check to prevent error handling 
+* error handling built in check to prevent error handling
+# java compound intrest calculator
+   HOW TO USE IT 
+     enter principal and press enter
+     enter rate and press enter
+      enter time and press enter
+      AND THAT IT IS YOUR COMPOUND INTRESST WILL SHOWN ON THE SCREEN 
+   
+
